@@ -28,7 +28,8 @@ h3{margin:0 0 6px;font-size:19px}
 .hero p.sub{font-size:19px;color:#4a423b;margin:0 0 20px}
 .pills{display:flex;flex-wrap:wrap;gap:8px}
 .pills span{background:#fff;border:1px solid #e5d8c8;border-radius:30px;padding:7px 13px;font-size:14px;font-weight:600}
-.mock{position:relative;max-width:360px;margin:0 auto}
+.heroimg{border-radius:18px;box-shadow:0 18px 40px rgba(47,42,38,.22);aspect-ratio:4/3;object-fit:cover}
+.mock{position:relative;max-width:300px;margin:0 auto 22px}
 .mock .sh{position:absolute;inset:0;background:#fff;border-radius:6px;box-shadow:0 10px 30px rgba(47,42,38,.15)}
 .mock .sh.a{transform:rotate(6deg) translate(18px,6px)}.mock .sh.b{transform:rotate(3deg) translate(9px,3px)}
 .mock img{position:relative;border-radius:6px;box-shadow:0 18px 40px rgba(47,42,38,.28);transform:rotate(-2deg)}
@@ -43,7 +44,7 @@ h3{margin:0 0 6px;font-size:19px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
 .card{background:var(--crema);border-radius:16px;padding:20px}
 .card .n{display:inline-block;background:var(--terra);color:#fff;font-weight:800;font-size:12px;border-radius:20px;padding:3px 10px;margin-bottom:10px;letter-spacing:.05em}
-.card svg{width:100%;height:120px;margin:4px 0 10px}
+.card .ph{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;margin:4px 0 12px}
 .card p{margin:0;font-size:15.5px;color:#4a423b}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:s}
 .steps div{border:2px solid #efe5d8;border-radius:16px;padding:18px;counter-increment:s}
@@ -85,9 +86,9 @@ footer a{color:#888}
 .sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12);padding:10px 14px;display:none;z-index:9}
 .sticky.on{display:block}.sticky .btn{font-size:17px;padding:14px;box-shadow:none}
 @media(max-width:760px){
+ .mock{max-width:220px}
  section{padding:42px 0}.hero{padding:22px 0 40px}
  .hero .grid,.natale .grid{grid-template-columns:1fr}
- .mock{max-width:260px}
  .gal{grid-template-columns:1fr 1fr}
  .prezzo{font-size:50px}
 }
@@ -102,7 +103,7 @@ footer a{color:#888}
   <p class="sub">Cartamodelli in scala reale per maglioncino, felpa con cappuccio, cappottino e bandane, dalla taglia XXS alla XXL, più il maglioncino per gatti. Stampi, ritagli e cuci, anche se non hai mai disegnato un cartamodello.</p>
   <div class="pills"><span>🐶 Cani XXS–XXL</span><span>🐱 Gatti S–L</span><span>🖨️ Fogli A4 in scala 1:1</span><span>🇮🇹 Istruzioni in italiano</span></div>
  </div>
- <div class="mock"><div class="sh a"></div><div class="sh b"></div><img src="img/copertina.webp" alt="Copertina dei Cartamodelli di Vestitini per Cani e Gatti" width="820" height="1161"></div>
+ <img class="heroimg" src="img/fotos/hero.jpg" alt="Donna nel suo angolo cucito con un piccolo cane che indossa una felpa rosa fatta a mano" width="1400" height="1050">
 </div></header>
 
 <section class="dolori"><div class="w">
@@ -126,12 +127,12 @@ footer a{color:#888}
 <section><div class="w">
  <h2>Cosa trovi dentro</h2>
  <div class="cards">
-  <div class="card"><span class="n">MODELLO 1 · CANI</span><svg viewBox="0 0 120 70"><path d="M20 8 Q34 4 46 10 L52 34 Q50 52 30 62 Q14 58 10 40 Q10 20 20 8Z" fill="#d9644a"/><path d="M62 10 Q70 8 76 12 L78 30 Q74 36 78 42 L76 58 Q68 62 62 58Z" fill="#e7c9a9"/><rect x="86" y="14" width="26" height="8" rx="2" fill="#8fb3a8"/><rect x="86" y="30" width="18" height="7" rx="2" fill="#8fb3a8"/></svg><h3>Maglioncino in pile</h3><p>Il capo più facile: dorso, pancia, collo a costina e bordi zampa. Si cuce in un pomeriggio. 7 taglie.</p></div>
-  <div class="card"><span class="n">MODELLO 2 · CANI</span><svg viewBox="0 0 120 70"><path d="M14 8 Q28 4 40 10 L46 34 Q44 52 24 62 Q8 58 6 40 Q6 20 14 8Z" fill="#2f4858"/><path d="M54 10 Q62 8 68 12 L70 30 Q66 36 70 42 L68 58 Q60 62 54 58Z" fill="#e7c9a9"/><path d="M78 14 Q92 6 108 14 Q116 32 106 50 L80 52 Z" fill="#d9644a"/></svg><h3>Felpa con cappuccio</h3><p>La stessa base del maglioncino, con il cappuccio già calcolato sullo scollo. 7 taglie.</p></div>
-  <div class="card"><span class="n">MODELLO 3 · CANI · 3 VERSIONI</span><svg viewBox="0 0 120 70"><path d="M30 6 Q60 2 90 6 Q104 8 104 16 Q98 22 88 20 Q84 30 90 38 Q92 56 60 64 Q28 56 30 38 Q36 30 32 20 Q22 22 16 16 Q16 8 30 6Z" fill="#2f4858"/><rect x="44" y="40" width="34" height="8" rx="3" fill="#f2c94c"/></svg><h3>Cappottino foderato con velcro</h3><p>Si mette in due secondi, senza infilare le zampe. Caldo, impermeabile o piumino trapuntato. 7 taglie.</p></div>
-  <div class="card"><span class="n">MODELLO 4 · CANI E GATTI</span><svg viewBox="0 0 120 70"><path d="M14 10 H56 L35 58Z" fill="#f2c94c"/><path d="M64 10 H112 L88 50Z" fill="#d9644a"/></svg><h3>Bandane: da collare e con lacci</h3><p>Il progetto da 20 minuti, perfetto anche da regalare. 7 taglie.</p></div>
-  <div class="card"><span class="n">MODELLO 5 · GATTI</span><svg viewBox="0 0 120 70"><path d="M24 10 Q36 6 46 12 L50 32 Q48 50 32 58 Q18 54 16 38 Q16 20 24 10Z" fill="#8fb3a8"/><path d="M60 12 Q66 10 72 14 L74 30 Q70 34 74 40 L72 54 Q66 58 60 54Z" fill="#e7c9a9"/><text x="88" y="44" font-size="26">🐱</text></svg><h3>Maglioncino per gatti</h3><p>Proporzioni da gatto: scollo più piccolo e giro zampa più comodo. 3 taglie.</p></div>
-  <div class="card"><span class="n">GUIDA + BONUS</span><svg viewBox="0 0 120 70"><polygon points="30,8 35,22 50,22 38,31 42,46 30,37 18,46 22,31 10,22 25,22" fill="#f2c94c"/><path d="M78 8 L96 32 H88 L102 54 H54 L68 32 H60Z" fill="#2b6f5d"/></svg><h3>Guida e applicazioni di Natale</h3><p>Come misurare, stampare, scegliere il tessuto e adattare il cartamodello, più 8 sagome natalizie in due grandezze e un cuscino-cuccia senza cartamodello.</p></div>
+  <div class="card"><span class="n">MODELLO 1 · CANI</span><img class="ph" src="img/fotos/maglioncino.jpg" alt="Barboncino con maglioncino in pile azzurro" loading="lazy" width="1400" height="1400"><h3>Maglioncino in pile</h3><p>Il capo più facile: dorso, pancia, collo a costina e bordi zampa. Si cuce in un pomeriggio. 7 taglie.</p></div>
+  <div class="card"><span class="n">MODELLO 2 · CANI</span><img class="ph" src="img/fotos/felpa.jpg" alt="Bulldog francese con felpa con cappuccio verde oliva" loading="lazy" width="1400" height="1400"><h3>Felpa con cappuccio</h3><p>La stessa base del maglioncino, con il cappuccio già calcolato sullo scollo. 7 taglie.</p></div>
+  <div class="card"><span class="n">MODELLO 3 · CANI · 3 VERSIONI</span><img class="ph" src="img/fotos/cappottino.jpg" alt="Bassotto con cappottino imbottito blu chiuso con velcro" loading="lazy" width="1400" height="1400"><h3>Cappottino foderato con velcro</h3><p>Si mette in due secondi, senza infilare le zampe. Caldo, impermeabile o piumino trapuntato. 7 taglie.</p></div>
+  <div class="card"><span class="n">MODELLO 4 · CANI E GATTI</span><img class="ph" src="img/fotos/bandana.jpg" alt="Beagle con bandana scozzese rossa al collare" loading="lazy" width="1400" height="1400"><h3>Bandane: da collare e con lacci</h3><p>Il progetto da 20 minuti, perfetto anche da regalare. 7 taglie.</p></div>
+  <div class="card"><span class="n">MODELLO 5 · GATTI</span><img class="ph" src="img/fotos/gatto.jpg" alt="Gatto con maglioncino grigio in jersey" loading="lazy" width="1400" height="1400"><h3>Maglioncino per gatti</h3><p>Proporzioni da gatto: scollo più piccolo e giro zampa più comodo. 3 taglie.</p></div>
+  <div class="card"><span class="n">GUIDA + BONUS</span><img class="ph" src="img/fotos/cucito.jpg" alt="Mani che cuciono un vestitino per cane alla macchina da cucire" loading="lazy" width="1400" height="1050"><h3>Guida e applicazioni di Natale</h3><p>Come misurare, stampare, scegliere il tessuto e adattare il cartamodello, più 8 sagome natalizie in due grandezze e un cuscino-cuccia senza cartamodello.</p></div>
  </div>
 </div></section>
 
@@ -183,7 +184,7 @@ footer a{color:#888}
    <li>8 sagome natalizie da ritagliare in feltro, in due grandezze</li>
   </ul>
  </div>
- <img src="img/anteprima-natale.webp" alt="Sagome natalizie da applicare sui vestitini" loading="lazy" width="820" height="1161">
+ <img src="img/fotos/natale.jpg" alt="Cane con maglione rosso e stella di feltro accanto all'albero di Natale" loading="lazy" width="1400" height="1050">
 </div></section>
 
 <section><div class="w">
@@ -199,6 +200,7 @@ footer a{color:#888}
 
 <section class="offerta" id="offerta"><div class="w">
  <div class="box">
+  <div class="mock"><div class="sh a"></div><div class="sh b"></div><img src="img/copertina.webp" alt="Copertina dei Cartamodelli di Vestitini per Cani e Gatti" width="820" height="1161" loading="lazy"></div>
   <div class="k">Accesso immediato</div>
   <h2>Cartamodelli di Vestitini per Cani e Gatti</h2>
   <ul class="check">
